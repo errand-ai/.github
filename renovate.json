@@ -21,5 +21,6 @@
     }
   ],
   "prHourlyLimit": 5,
-  "prConcurrentLimit": 10
+  "prConcurrentLimit": 10,
+  "npmrc": "@errand-ai:registry=https://npm.pkg.github.com"
 }
